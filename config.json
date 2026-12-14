@@ -1,0 +1,90 @@
+
+{
+  "sites": [],
+  "crawl": {
+    "enable": true,
+    "exclude": "",
+    "max_fails": 5,
+    "include_nodes": true,
+    "persist": {
+      "subscribe": "crawledsubs",
+      "nodes": "crawledproxies"
+    },
+    "task": {
+      "rename": "",
+      "include": "",
+      "exclude": ""
+    },
+    "telegram": {
+      "enable": false,
+      "pages": 5,
+      "exclude": "",
+      "channels": {}
+    },
+    "google": {
+      "enable": false,
+      "exclude": "",
+      "limit": 100,
+      "days": 7,
+      "exclude_sites": [],
+      "push_to": []
+    },
+    "yandex": {
+      "enable": false,
+      "exclude": "",
+      "days": 3,
+      "pages": 5,
+      "exclude_sites": [],
+      "push_to": []
+    },
+    "github": {
+      "enable": true,
+      "pages": 2,
+      "push_to": ["free"],
+      "exclude": "",
+      "exclude_repos": []
+    },
+    "twitter": {
+      "enable": false,
+      "users": {}
+    },
+    "repositories": [],
+    "pages": [],
+    "scripts": []
+  },
+  "groups": {
+    "free": {
+      "emoji": true,
+      "list_only": false,
+      "targets": {
+        "clash": "clash-output"
+      },
+      "regularize": {
+        "enable": false,
+        "locate": true,
+        "residential": false,
+        "digits": 2
+      }
+    }
+  },
+  "storage": {
+    "engine": "gist",
+    "items": {
+      "clash-output": {
+        "username": "hladno-steklo123",
+        "gist_id": "2806e6154af54b9d23c53ffabc550587",
+        "filename": "clash.yaml"
+      },
+      "crawledsubs": {
+        "username": "hladno-steklo123",
+        "gist_id": "2806e6154af54b9d23c53ffabc550587",
+        "filename": "subscriptions.json"
+      },
+      "crawledproxies": {
+        "username": "hladno-steklo123",
+        "gist_id": "2806e6154af54b9d23c53ffabc550587",
+        "filename": "proxies.txt"
+      }
+    }
+  }
+}
