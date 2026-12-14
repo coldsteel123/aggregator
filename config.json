@@ -71,17 +71,17 @@
     "engine": "gist",
     "items": {
       "clash-output": {
-        "username": "hladno-steklo123",
+        "username": "coldsteel123",
         "gist_id": "2806e6154af54b9d23c53ffabc550587",
         "filename": "clash.yaml"
       },
       "crawledsubs": {
-        "username": "hladno-steklo123",
+        "username": "coldsteel123",
         "gist_id": "2806e6154af54b9d23c53ffabc550587",
         "filename": "subscriptions.json"
       },
       "crawledproxies": {
-        "username": "hladno-steklo123",
+        "username": "coldsteel123",
         "gist_id": "2806e6154af54b9d23c53ffabc550587",
         "filename": "proxies.txt"
       }
