@@ -1,4 +1,3 @@
-
 {
   "sites": [],
   "crawl": {
@@ -39,8 +38,10 @@
     },
     "github": {
       "enable": true,
-      "pages": 2,
-      "push_to": ["free"],
+      "pages": 3,
+      "push_to": [
+        "free"
+      ],
       "exclude": "",
       "exclude_repos": []
     },
