@@ -15,10 +15,25 @@
       "exclude": ""
     },
     "telegram": {
-      "enable": false,
-      "pages": 5,
+      "enable": true,
+      "pages": 2,
       "exclude": "",
-      "channels": {}
+      "channels": {
+        "abc_vpn_configs": {
+          "include": "",
+          "exclude": "",
+          "push_to": [
+            "free"
+          ]
+        },
+        "OnlineVpnConfigs": {
+          "include": "",
+          "exclude": "",
+          "push_to": [
+            "free"
+          ]
+        }
+      }
     },
     "google": {
       "enable": false,
